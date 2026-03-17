@@ -23,8 +23,11 @@ function Landing() {
               family, and co-workers.
             </p>
           </div>
-          <a href="/" className="btn w-48 h-15 rounded-4xl element-center text-white font-medium mt-8">Get started</a>
+          <a href="/" className="primary w-48 h-15 rounded-4xl element-center text-white font-medium mt-8">Get started</a>
         </div>
+      </div>
+      <div>
+        <img src="/src/assets/images/bg-curvy-desktop.svg" alt="img" className=" w-full h-full"/>
       </div>
     </section>
   );
